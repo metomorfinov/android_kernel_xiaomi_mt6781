@@ -192,8 +192,9 @@ enum mt_cpu_dvfs_id {
 #define NR_FREQ_VPU 16
 #define NR_FREQ_CPU 16
 
-#define L_FREQ_BASE			2000000
-#define B_FREQ_BASE			2050000
+/* OC: база частоты EEM под разгон (A55 2.1, A76 2.2 ГГц) */
+#define L_FREQ_BASE			2100000
+#define B_FREQ_BASE			2200000
 #define	CCI_FREQ_BASE		1400000
 #define GPU_FREQ_BASE		790000
 #define B_M_FREQ_BASE		1670000

@@ -9,7 +9,7 @@
 
 #define CLATM_SET_INIT_CFG			(1)
 
-#define CLATM_INIT_CFG_0_TARGET_TJ		(75000)
+#define CLATM_INIT_CFG_0_TARGET_TJ		(80000) /* OC: тротлинг 75 -> 80 °C (потолок 85) */
 #define CLATM_INIT_CFG_0_EXIT_POINT		(10000)
 #define CLATM_INIT_CFG_0_FIRST_STEP		(3960)
 #define CLATM_INIT_CFG_0_THETA_RISE		(2)

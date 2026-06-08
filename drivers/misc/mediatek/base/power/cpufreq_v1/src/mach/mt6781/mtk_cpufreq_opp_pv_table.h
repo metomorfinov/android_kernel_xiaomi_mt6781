@@ -13,7 +13,7 @@
 static unsigned int OPP_6781T_Tbl[NR_FREQ * NR_MT_CPU_DVFS][ARRAY_COL_SIZE] = {
 	/* Freq, Vproc, post_div, clk_div */
 	/* LL */
-	{ 2000, 85, 1, 1 },
+	{ 2100, 85, 1, 1 }, /* OC: A55 2.0 -> 2.1 ГГц */
 	{ 1933, 81, 1, 1 },
 	{ 1866, 77, 1, 1 },
 	{ 1800, 72, 1, 1 },
@@ -30,7 +30,7 @@ static unsigned int OPP_6781T_Tbl[NR_FREQ * NR_MT_CPU_DVFS][ARRAY_COL_SIZE] = {
 	{ 774, 28, 4, 1 },
 	{ 500, 16, 4, 1 },
 	/* L */
-	{ 2050, 99, 1, 1 },
+	{ 2200, 99, 1, 1 }, /* OC: A76 2.05 -> 2.2 ГГц */
 	{ 1986, 95, 1, 1 },
 	{ 1923, 90, 1, 1 },
 	{ 1860, 86, 1, 1 },
